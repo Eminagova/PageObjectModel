@@ -1,0 +1,16 @@
+[
+    {
+        "studentFirstName": "Test",
+        "studentLastName": "Testovski",
+        "studentEmail": "testing@gmail.com",
+        "studentGender": "Male",
+        "studentMobileNumber": "0038975100",
+        "studentSubject": "English",
+        "studentHobbies": "Music",
+        "studentCurrentAddress": "Ulica 10",
+        "studentState": "NCR",
+        "studentCity": "Delhi"
+    }
+
+
+]

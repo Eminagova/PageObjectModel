@@ -1,0 +1,17 @@
+[
+    {
+        "description": "valid user data",
+        "firstName": "Petko",
+        "lastName": "Petkovski",
+        "userName": "Petko88",
+        "password": "1234!@"
+    },
+    {
+        "description": "invalid user data",
+        "firstName": "Test",
+        "lastName": "Testovski",
+        "userName": "Test67",
+        "password": "11223344"
+    }
+]
+

@@ -1,0 +1,30 @@
+[
+    {
+        "description": "valid user data",
+        "fullName": "John Doe",
+        "userEmail": "johnDoe@email.com",
+        "currentAddress": "Address1",
+        "permanentAddress": "Address2"
+    },
+    {
+        "description": "invalid user data",
+        "fullName": "Hans Musterman",
+        "userEmail": "hansMusterman@mail.com",
+        "currentAddress": "Address3",
+        "permanentAddress": "Address4"
+    },
+    {
+        "description": "third set user data",
+        "fullName": "Test Musterman",
+        "userEmail": "testTestson@mail.com",
+        "currentAddress": "Address5",
+        "permanentAddress": "Address6"
+    },
+    {
+        "description": "fourth set user data",
+        "fullName": "Tim Tims",
+        "userEmail": "timtims@mail.com",
+        "currentAddress": "Address7",
+        "permanentAddress": "Address8"
+    }
+]
